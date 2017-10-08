@@ -8,3 +8,25 @@ Below is shown the following phases it is the project divided:
 *INSPIRATION PROCESS*
 
 Proposal ideas
+
+Description
+
+Storytelling
+
+*IDEATION PROCESS*
+
+Requirements and components
+
+Flow diagram
+
+Code development (PseudoCode): 
+
+*IMPLEMENTATION PROCESS*
+
+Connections
+
+Code
+
+Prototype
+
+Video

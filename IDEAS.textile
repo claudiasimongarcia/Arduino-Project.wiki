@@ -1,0 +1,15 @@
+*Proposal ideas*
+
+We started with a brainstorming trying to develop as much as we could our imagination. Below is shown the ideas we initially had:
+
+**1. Alarm clock:**
+
+**2. Pill organizer:** consist in a simple box where the are all the pills of the week and also
+
+**3. Puppet moving:**
+ 
+**4. Food dispenser:**
+
+**5. Kids game:** the intention is to help kids learn the colors through a game, like making different sounds telling them if it is correct or not.
+
+**6. Forest fire alarm:** through a smoke detector and a gps, be able to transmit the information in case of fire. 

@@ -1,5 +1,5 @@
 **Description**
 
-The aim of this product is to give the meal to our dog in a different way. What does it mean? Our proposal is a system where there is an alarm clock, a food dispenser and a lever. This 3 components permits the dog be introduce in a game at lunch time. 
+The aim of this product is to give the meal to our dog in a different way. What does it mean? Our proposal is a system where there is an alarm clock, a food dispenser and a button. This 3 components permits the dog be introduce in a game at lunch time. 
 
 The owner can programmed the time he or she wants the dog eat in the alarm clock. When the alarm clock sounds (a sound that the dog can recognize it is time to eat), the dog will come and he has to lower the level to stop it. At that time, the food dispenser will open and the dog will be able to eat.

@@ -8,7 +8,7 @@ We started with a brainstorming trying to develop as much as we could our imagin
 
 **3. Puppet moving:**a puppet in motion with different kind of sensors. (imitating a person)
  
-+**4. Food dispenser:**+ a food dispenser for dogs considering as a game, between an alarm clock that you can programmed. At the time that starts ringing, the dog will come (because he will know the sound) and press the button to turn arround  the food dispenser and let the food go down.
++**4. Food dispenser:**+ a food dispenser for dogs considered as a game, between an alarm clock that you can programmed. At the time that starts ringing, the dog will come (because he will know the sound) and press the button to turn arround  the food dispenser and let the food go down.
 
 **5. Kids game:** the intention is to help kids learn the colors through a game, like making different sounds telling them if it is correct or not.
 

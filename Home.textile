@@ -9,7 +9,7 @@ Below is shown the following phases it is the project divided:
 
 "Proposal ideas":https://github.com/claudiasimongarcia/Arduino-Project/wiki/IDEAS
 
-Description
+"Description":https://github.com/claudiasimongarcia/Arduino-Project/wiki/DESCRIPTION
 
 Storytelling
 

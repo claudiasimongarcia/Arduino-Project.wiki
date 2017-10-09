@@ -7,7 +7,7 @@ Below is shown the following phases it is the project divided:
 
 *INSPIRATION PROCESS*
 
-Proposal ideas
+"Proposal ideas":https://github.com/claudiasimongarcia/Arduino-Project/wiki/IDEAS/_edit
 
 Description
 

@@ -2,7 +2,7 @@ _*Proposal ideas*_
 
 We started with a brainstorming trying to develop as much as we could our imagination. Below is shown the ideas we initially had:
 
-**1. Alarm clock:**an alarm clock that wakes you up punishing and only stops ringing if write the correct code.
+**1. Alarm clock:**an alarm clock that wakes you up punishing and only stops ringing if you write the correct code.
 
 **2. Pill organizer:** as the same word says, consist in a simple small box where you can find all the pills of the week and, at the same time, organize all of them according to each day. Also will have an alarm clock that will sounds at the right time and will just open the correct compartment to let you know it's time to take the pills and which onces.
 

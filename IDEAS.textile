@@ -2,14 +2,18 @@
 
 We started with a brainstorming trying to develop as much as we could our imagination. Below is shown the ideas we initially had:
 
-**1. Alarm clock:**
+**1. Alarm clock:**an alarm clock that wakes you up punishing and only stops ringing if write the correct code.
 
-**2. Pill organizer:** consist in a simple box where the are all the pills of the week and also
+**2. Pill organizer:** as the same word says, consist in a simple small box where you can find all the pills of the week and, at the same time, organize all of them according to each day. Also will have an alarm clock that will sounds at the right time and will just open the correct compartment.
 
-**3. Puppet moving:**
+**3. Puppet moving:**a puppet in motion with different kind of sensors. (imitating a person)
  
-**4. Food dispenser:**
+**4. Food dispenser:**a food dispenser working with a system, between an alarm clock that you can programmed. At the time that starts ringing, the dog will come (because he will know the sound) and lower the level to open the food dispenser.
 
 **5. Kids game:** the intention is to help kids learn the colors through a game, like making different sounds telling them if it is correct or not.
 
 **6. Forest fire alarm:** through a smoke detector and a gps, be able to transmit the information in case of fire. 
+
+**7. Key system:** a different way to open the house door. Knocking the door in code, so you won’t need a key.
+
+**8. Turn the gas off:** the intention is to turn off the bottle gas in case it still on. 

@@ -1,7 +1,21 @@
 
 _**Description**_
 
-The aim of this product is to give the meal to our dog in a different way. What does it mean? Our proposal is a system where there is an alarm clock, a food dispenser and a button. This 3 components permits the dog be introduce in a game at lunch time. 
+The aim of this product is a board game where the main objective is introduced a small ball in the correct hole (this one will be illuminate) and avoid falling in other holes. This ball is moving with a bar, controlled by two motors, each one in an extreme and they also work individually (like a joystick for each motor). In order words, depending on the inclination of the bar, the ball is going to move in one direction or another, avoiding the wrong holes until it arrives at the correct one.
 
-The owner can programmed the time he or she wants the dog eat, in the alarm clock. When the alarm clock sounds (a sound that the dog can recognize it is time to eat), the dog will come and press the button to stop it. At that time, the food dispenser will turn arround and the food will go down, so the dog will be able to eat.
+To detect if the ball has fall in the correct hole, there will be a sensor that is going to activate at the moment that the ball falls. Once it falls till the game base, there will be another sensor. Thus, if both of them are activated, does it mean that the ball has fall in the correct hole. If there is just one sensor, meaning the once is on the game base, does it mean that the ball has fall in an incorrect one.
 
+After that, the game can use a different type of illumination and sound, depending if it's right or not.
+
+Furthermore, if we want to increase the level, we will change the base of the holes. The more level, the more holes. 
+Another option will be cover or discover some holes at the moment the person is playing. Also, turning off the light so the person won't be able to see the holes, or stopping the motors for 3 seconds.
+
+_Español:_
+Un juego de mesa con el objetivo principal de meter una bola en el agujero correcto (este estaría iluminado) y evitar que esta caiga por los agujeros incorrectos. La pelota se mueve a partir de una barra, y esta se compone de dos motores en cada extremo que funcionan individualmente (un joystick diferente para cada motor). Es decir, según la inclinación de la barra la pelota va hacia una dirección u otra, esquivando los agujeros incorrectos hasta llegar al correcto.
+
+Para detectar que la bola ha caído por el agujero correcto, este se compondría de un sensor que se activa en el momento en el que cae la bola. Y una vez cae hasta a la base del juego, hay otro sensor que se activa. Por tanto si se activan los dos sensores es que la bola ha caído por el agujero correcto. Si solo se activa un sensor, es decir el de la base, significa que ha caído la bola por un agujero incorrecto.
+
+Después se utilizaría un tipo de iluminación y sonido, según si se ha acertado o no.
+
+Para ir aumentado de nivel, se cambiarían la base donde se encuentra los agujeros. Como más nivel, más agujeros.
+Otras opciones de nivel serían tapar o destapar agujeros justo en el momento de juego, apagar la luz del juego para que así sea más difícil visualizar los agujeros, parar el control de los motores por unos segundos, etc.

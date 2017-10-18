@@ -1,7 +1,6 @@
 Welcome to our little corner!
 We are Sandro del Val and Claudia Simon from Elisava University of Barcelona.
-
-In this wiki, we are going to show you the Arduino Project we are working.
+In this wiki, we are going to show you the Arduino Project we are working on.
 
 Below is shown the following phases it is the project divided: 
 

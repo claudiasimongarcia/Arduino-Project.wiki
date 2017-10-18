@@ -30,5 +30,5 @@ Furthermore, if we want to increase the level, we will change the base of the ho
 Another option will be cover or discover some holes at the moment the person is playing. Also, turning off the light so the person won't be able to see the holes, or stopping the motors for 3 seconds.
 
 **11. mp3:** a mp3 able to change the songs depending on the pulsations. For example, if you are running, the mp3 will switch automatically to an activated song because of the increase of the pulse. Another case is when you are in bed, relax and calm, the mp3 will replace to chill songs.
-Due to a bracelet, capable to detect the pulse, will permit all these variations. 
+Due to a bracelet, capable to detect the pulse, will permit all this variations. 
 Other possibilities will be to change the track or the volume with some kind of moments make with the hand.

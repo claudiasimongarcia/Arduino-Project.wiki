@@ -21,12 +21,14 @@ We started with a brainstorming trying to develop as much as we could our imagin
 <pre><code></code></pre>
 _*New ideas*_
 
-**9. Solar system:** a solar system project that goes on time, in other words, it will be like a solar system balls with the particularity that they are moving at real time.
+_**9. Solar system:**_ a solar system project that goes on time, in other words, it will be like a solar system balls with the particularity that they are moving at real time.
 
-**10. Board game:** a board game where the main objective is introduced a small ball in the correct hole (this one will be illuminate) and avoid falling in other holes. This ball is moving with a bar, controlled by two motors, each one in an extreme and they also work individually (like a joystick for each motor). In order words, depending on the inclination of the bar, the ball is going to move in one direction or another, avoiding the wrong holes until it arrives at the correct one.
+_**10. Board game:**_ a board game where the main objective is introduced a small ball in the correct hole (this one will be illuminate) and avoid falling in other holes. This ball is moving with a bar, controlled by two motors, each one in an extreme and they also work individually (like a joystick for each motor). In order words, depending on the inclination of the bar, the ball is going to move in one direction or another, avoiding the wrong holes until it arrives at the correct one.
 To detect if the ball has fall in the correct hole, there will be a sensor that is going to activate at the moment that the ball falls. Once it falls till the game base, there will be another sensor. Thus, if both of them are activated, does it mean that the ball has fall in the correct hole. If there is just one sensor, meaning the once is on the game base, does it mean that the ball has fall in an incorrect one.
 After that, the game can use a different type of illumination and sound, depending if it's right or not.
 Furthermore, if we want to increase the level, we will change the base of the holes. The more level, the more holes. 
 Another option will be cover or discover some holes at the moment the person is playing. Also, turning off the light so the person won't be able to see the holes, or stopping the motors for 3 seconds.
 
-**11. mp3:** an mp3 able to change the songs depending on the pulsations. For example, if you are running, the mp3 will switch the song automatically because of the increase of the pulse. On the other hand, if you are in bed, relax and calm, the mp3 will 
+**11. mp3:** a mp3 able to change the songs depending on the pulsations. For example, if you are running, the mp3 will switch automatically to an activated song because of the increase of the pulse. Another case is when you are in bed, relax and calm, the mp3 will replace to chill songs.
+Due to a bracelet, capable to detect the pulse, will permit all these variations. 
+Other possibilities will be to change the track or the volume with some kind of moments make with the hand.

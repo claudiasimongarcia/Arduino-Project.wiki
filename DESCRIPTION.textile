@@ -1,5 +1,9 @@
 
 _**Description**_
 
-The aim of this product is a board game where the main objective is introduced a small ball in the correct hole (this one will be illuminate) and avoid falling in other holes. This ball is moving with a bar, controlled by two motors, each one in an extreme and they also work individually (like a joystick for each motor). In order words, depending on the inclination of the bar, the ball is going to move in one direction or another, avoiding the wrong holes until it arrives at the correct one.
+The aim of this product is a mp3 able to change the songs depending on the pulsations. The main piece is a bracelet, compound of a sensor capable to detect the pulse, different kind of buttons and some leds.  
 
+How it works? If the person is running (the pulse is increasing), the mp3 will automatically switch the song for an activated one. On the other hand, if the person is relax, the mp3 will replace to calmer songs. 
+Additionally, the buttons of the bracelet permit the user to change the song or the volume whenever he wants.
+
+Another piece of the product is a glove. This part is address to those people who goes running, because of easiest system to switch the song or change the volume. Due to the fingers and sensors, the person can run the thumb along the other fingers to make it happen.

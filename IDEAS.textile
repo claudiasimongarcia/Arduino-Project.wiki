@@ -18,9 +18,6 @@ We started with a brainstorming trying to develop as much as we could our imagin
 
 -**8. Turn the gas off:**- the intention is to turn off the bottle gas in case it still on with a sensor that detects the gas.
 
-<pre><code></code></pre>
-_*New ideas*_
-
 -**9. Solar system:**- a solar system project that goes on time, in other words, it will be like a solar system balls with the particularity that they are moving at real time.
 
 -**10. Board game:**- a board game where the main objective is introduced a small ball in the correct hole (this one will be illuminate) and avoid falling in other holes. This ball is moving with a bar, controlled by two motors, each one in an extreme and they also work individually (like a joystick for each motor). In order words, depending on the inclination of the bar, the ball is going to move in one direction or another, avoiding the wrong holes until it arrives at the correct one.

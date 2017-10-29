@@ -18,7 +18,7 @@ Below is shown the following phases it is the project divided:
 
 "Flow Diagram":https://github.com/claudiasimongarcia/Arduino-Project/wiki/FLOW-DIAGRAM
 
-Code development (PseudoCode): 
+"Code develompent (PseudoCode)":https://github.com/claudiasimongarcia/Arduino-Project/wiki/PSEUDOCODE
 
 *IMPLEMENTATION PROCESS*
 

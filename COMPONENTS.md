@@ -6,9 +6,9 @@ _**Arduino Nano**_: As the glove size it is not too big, we have consider approp
 
 _**Pulse sensor**_: To detect how fast is going the beat. Outputs an analog signal corresponding to a person's pulse.
 
-_**Buttons **_: to turn on or off, to press pause or reproduction, or to go forward or rewind.
+_**Button**_s: to turn on or off, to press pause or reproduction, or to go forward or rewind.
 
-**_Touch Sensor Strip _**: As your finger moves up and down the strip, the volume change.
+_**Touch Sensor Strip**_: As your finger moves up and down the strip, the volume change.
 
 _**SD target**_ and display SD: To save the lists and the songs.
 

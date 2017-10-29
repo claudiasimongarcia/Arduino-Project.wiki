@@ -18,6 +18,8 @@ _**SD target**_ and display SD: To save the lists and the songs.
 
 _**Cable**_
 
+![cables](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/FGFQB07HX7P7I3J.MEDIUM.jpg)
+
 _**Leds**_
 
 _**Batteries**_ and battery case

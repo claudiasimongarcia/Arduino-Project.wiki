@@ -10,7 +10,7 @@ Below is shown the following phases it is the project divided:
 
 "Description":https://github.com/claudiasimongarcia/Arduino-Project/wiki/DESCRIPTION
 
-Storytelling
+"Storyboard":https://github.com/claudiasimongarcia/Arduino-Project/wiki/Storyboard
 
 *IDEATION PROCESS*
 

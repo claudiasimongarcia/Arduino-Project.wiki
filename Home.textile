@@ -16,7 +16,7 @@ Below is shown the following phases it is the project divided:
 
 "Components":https://github.com/claudiasimongarcia/Arduino-Project/wiki/COMPONENTS
 
-Flow diagram
+"Flow Diagram":https://github.com/claudiasimongarcia/Arduino-Project/wiki/FLOW-DIAGRAM
 
 Code development (PseudoCode): 
 

@@ -4,6 +4,8 @@ Here's a list of all the material we have used to develop the prototype.
 
 _**Arduino Nano**_: As the glove size it is not too big, we have consider appropiate to use the Arduino nano.
 
+![arduino](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/ARDUINO_NANO_03.png)
+
 _**Pulse sensor**_: To detect how fast is going the beat. Outputs an analog signal corresponding to a person's pulse.
 
 _**Buttons**_: to turn on or off, to press pause or reproduction, or to go forward or rewind.

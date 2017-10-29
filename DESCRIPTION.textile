@@ -7,3 +7,5 @@ How it works? If the person is running (the pulse is increasing), the mp3 will a
 Additionally, the buttons of the bracelet permit the user to change the song or the volume whenever he wants.
 
 Another piece of the product is a glove. This part is address to those people who goes running, because of easiest system to switch the song or change the volume. Due to the fingers and sensors, the person can run the thumb along the other fingers to make it happen.
+
+!https://github.com/claudiasimongarcia/Arduino-Project/blob/master/sketchs.png(sketch)!

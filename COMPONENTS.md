@@ -8,6 +8,8 @@ _**Pulse sensor**_: To detect how fast is going the beat. Outputs an analog sign
 
 _**Buttons**_: to turn on or off, to press pause or reproduction, or to go forward or rewind.
 
+![Buttons](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/push-button-12x12x8mm.jpg)
+
 _**Touch Sensor Strip**_: As your finger moves up and down the strip, the volume change.
 
 ![touch sensor](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/soft_pot_100mm.jpg)

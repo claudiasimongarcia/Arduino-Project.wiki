@@ -14,7 +14,7 @@ Below is shown the following phases it is the project divided:
 
 *IDEATION PROCESS*
 
-Requirements and components
+!Components":https://github.com/claudiasimongarcia/Arduino-Project/wiki/COMPONENTS
 
 Flow diagram
 

@@ -22,6 +22,8 @@ _**Cable**_
 
 _**Leds**_
 
+![leds](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/Big-Promotion-3W-7W-9W-10W-20W-30W-Round-COB-LED-SMD-Chip-High-Power-Lights.jpg)
+
 _**Batteries**_ and battery case
 
 _**Bluetooth**_: The headphones are connected through bluetooth.

@@ -10,6 +10,8 @@ _**Buttons**_: to turn on or off, to press pause or reproduction, or to go forwa
 
 _**Touch Sensor Strip**_: As your finger moves up and down the strip, the volume change.
 
+![touch sensor](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/soft_pot_100mm.jpg)
+
 _**SD target**_ and display SD: To save the lists and the songs.
 
 _**Cable**_

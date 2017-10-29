@@ -8,6 +8,8 @@ _**Arduino Nano**_: As the glove size it is not too big, we have consider approp
 
 _**Pulse sensor**_: To detect how fast is going the beat. Outputs an analog signal corresponding to a person's pulse.
 
+![pulse](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/11574-04.jpg)
+
 _**Buttons**_: to turn on or off, to press pause or reproduction, or to go forward or rewind.
 
 ![Buttons](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/push-button-12x12x8mm.jpg)

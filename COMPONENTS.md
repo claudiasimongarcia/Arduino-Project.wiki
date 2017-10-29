@@ -18,6 +18,8 @@ _**Touch Sensor Strip**_: As your finger moves up and down the strip, the volume
 
 _**SD target**_ and display SD: To save the lists and the songs.
 
+![SD](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/14226692_Alt02.jpeg)
+
 _**Cable**_
 
 ![cables](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/FGFQB07HX7P7I3J.MEDIUM.jpg)

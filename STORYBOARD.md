@@ -1,3 +1,2 @@
 We present a storytelling of how the product and the user interact:
-
-![WE](Arduino-Project/storyboard.png)
+![STORYBOARD](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/storyboard.png)

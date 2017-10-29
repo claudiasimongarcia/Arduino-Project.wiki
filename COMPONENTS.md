@@ -36,4 +36,6 @@ _**Bluetooth**_: The headphones are connected through bluetooth.
 
 ![bluetooth](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/hc-05-bluetooth-modulis-92-500x500.png)
 
-Conversor a 5V
+**Prototype materials:**
+
+_**Glove**_: The main piece, where all the components will be in.

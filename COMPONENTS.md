@@ -14,7 +14,7 @@ _**Buttons**_: to turn on or off, to press pause or reproduction, or to go forwa
 
 ![Buttons](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/push-button-12x12x8mm.jpg)
 
-_**Touch Sensor **_
+_**Touch Sensor**_
 
 _**Touch Sensor Strip**_: As your finger moves up and down the strip, the volume change.
 

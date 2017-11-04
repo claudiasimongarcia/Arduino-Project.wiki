@@ -1,11 +1,10 @@
 
 _**Description**_
 
-The aim of this product is a mp3 able to change the songs depending on the pulsations. The main piece is a bracelet + a glove, compound of a sensor capable to detect the pulse, different kind of buttons and some leds.  
+The aim of this product is an mp3 able to change the songs depending on the pulsations. The main piece is a bracelet + a glove, compound of a sensor capable to detect the pulse, touch sensors, buttons and some leds.  
 
-How it works? If the person is running (the pulse is increasing), the mp3 will automatically switch the song for an activated one. On the other hand, if the person is relax, the mp3 will replace to calmer songs. 
-Additionally, the buttons of the bracelet permit the user to change the song or the volume whenever he wants.
+How it works? If the person is running (the pulse is increasing), the mp3 will automatically switch the song to an activated one. On the other hand, if the person is relaxed, the mp3 will replace to a calmer song. 
 
-Additionally, the part of the glove is address to those people who goes running, because of easiest system to switch the song or change the volume. Due to the fingers and sensors, the person can run the thumb along the other fingers to make it happen.
+Additionally, the part of the glove is addressed to those people who goes running, because of easiest system to switch the song or change the volume. With the touch sensors at the top part of the fingers, the person can touch that and switch the song, press pause or play. Another piece is a potentiometer at the upper part of the hand, this can permit the user change the volume.  
 
 !https://github.com/claudiasimongarcia/Arduino-Project/blob/master/sketchs.png(sketch)!

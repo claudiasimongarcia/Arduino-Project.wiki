@@ -5,3 +5,4 @@ This our first flow diagram:
 
 New diagram for the redesign product:
 
+![diagrama](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/diagrama2.png)

@@ -22,7 +22,6 @@ The fact of only providing a single button implies defining it as:
 - Press once, is to change the song for the next one.
 - Press twice, is to change the song for the previous one.
 
-!Arduino-Project/p01.pdf(a)!
-
+!https://github.com/claudiasimongarcia/Arduino-Project/blob/master/p01.pdf(a)!
 
 

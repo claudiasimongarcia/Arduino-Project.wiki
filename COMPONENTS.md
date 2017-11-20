@@ -25,6 +25,8 @@ _**Card reader module**_: Read the songs and play them.
 
 _**Jack**_: To connect the earphones.
 
+![jack](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/3.5mm-audio-jack-500x500.jpg)
+
 _**Cable**_: To connect all the system.
 
 ![cables](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/FGFQB07HX7P7I3J.MEDIUM.jpg)

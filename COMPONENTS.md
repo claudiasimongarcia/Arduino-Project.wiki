@@ -31,9 +31,11 @@ _**Cable**_: To connect all the system.
 
 ![cables](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/FGFQB07HX7P7I3J.MEDIUM.jpg)
 
-_**Batteries**_ and battery case
-
 _**Resistences**_ 
+
+![resistencies](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/Resistencias.png)
+
+_**Batteries**_ and battery case
 
 **Prototype materials:**
 

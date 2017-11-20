@@ -8,3 +8,22 @@ How it works? If the person is running (the pulse is increasing), the mp3 will a
 Additionally, the part of the glove is addressed to those people who goes running, because of easiest system to switch the song or change the volume. With the touch sensors at the top part of the fingers, the person can touch that and switch the song, press pause or play. Another piece is a potentiometer at the upper part of the hand, this can permit the user change the volume.  
 
 !https://github.com/claudiasimongarcia/Arduino-Project/blob/master/sketchs.png(sketch)!
+
+
+_**New idea**_
+
+To offer more interaction with the user, we have redesigned the mp3 in order to introduce the previous system into oneself, in other words, to interact with a single button all the predetermined functions.
+
+The idea consists of an elastic strip around the thorax that fits the body and includes all the elements inside. On the left side there would be the heart rate monitor, in the middle area the main button, and on the other side, the sensot touch to change the volume and the jack to connect the headphones.
+
+The fact of only providing a single button implies defining it as:
+
+- Press 3 seconds to turn on, and also to turn off.
+- Press once, is to change the song for the next one.
+- Press twice, is to change the song for the previous one.
+
+
+
+
+
+

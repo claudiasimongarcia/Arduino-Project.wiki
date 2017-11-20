@@ -23,6 +23,8 @@ _**SD target**_: To save the lists and the songs.
 
 _**Card reader module**_: Read the songs and play them.
 
+![card](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/u-disk-audio-player-sd-card-voice-module-mp3-sound-module-wtv020-sd-16p-arduino-1.jpg)
+
 _**Jack**_: To connect the earphones.
 
 ![jack](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/3.5mm-audio-jack-500x500.jpg)

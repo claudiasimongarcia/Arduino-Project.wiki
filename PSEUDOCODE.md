@@ -3,9 +3,29 @@ To start experimenting with the different components, we have been testing some 
 **PULSE SENSOR:**
 It essentially combines a simple optical heart rate sensor with amplification and noise cancellation circuitry making it fast and easy to get reliable pulse readings.
 
-Connect the sensor’s power supply pins to the arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. 
+Connect the sensor’s power supply pins to the arduino board supply pin:
+
+Pulse sensor pin	Arduino pin
+ –	                Gnd pin
+ +	                5v pin
+ s	                Arduino A0 (analog input 0)
 
 Below you can read the code we have used to try the Pulse sensor: 
+
+```java
+int x; // Declare a variable
+
+void setup() {
+  pinMode (A0, INPUT); // Pulse Sensor purple wire connected to analog pin 0, is an INPUT
+  Serial.begin(9600);
+}
+
+void loop() {
+   x = analogRead(A0); //Read the values from the Pulse Sensor
+  delay(1000);
+  Serial.println(x);
+}
+```
 
 **TOUCH SENSOR STRIP:**
 
@@ -19,7 +39,6 @@ This is an image of all the pins that the module has. In our case we just have u
 - To save the mp3 files in the SD card, you have to create a mp3 folder and save the files there with this codification: "0001.mp3".
 
 Below you can read the code we have used to try the DfPlayer: 
-
 
 
 

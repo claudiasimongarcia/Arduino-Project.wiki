@@ -1,1 +1,14 @@
-Prototype
+The first step we have done to do the **PROTOTYPE** is the circuit built on the protoboard before adapting it to the product dimentions.
+
+(FOTO)
+
+
+The second step has been the welded circuit. The connections are between the DfPlayer, the jack, the pulse and the Arduino nano. The photos shows how we have done and the final result. In this case, we have tried to do the smallest as possible to fit in the product.
+
+(FOTOS)
+
+The third step has been the prototype. We have sew a first example to fit all the components inside and to adapt the strip at the body.
+
+(FOTO OBJECTE)
+
+(FOTO AMB USUARI)

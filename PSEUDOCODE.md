@@ -10,7 +10,7 @@ Pulse sensor pin	Arduino pin
  +	                5v pin
  s	                Arduino A0 (analog input 0)
 
-Below you can read the code we have used to try the Pulse sensor: 
+Below you can read the code we have used to try the Pulse Sensor: 
 
 ```java
 int x; // Declare a variable
@@ -39,7 +39,6 @@ This is an image of all the pins that the module has. In our case we just have u
 - To save the mp3 files in the SD card, you have to create a mp3 folder and save the files there with this codification: "0001.mp3".
 
 Below you can read the code we have used to try the DfPlayer: 
-
 
 
 

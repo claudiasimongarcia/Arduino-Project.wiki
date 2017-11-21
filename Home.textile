@@ -24,8 +24,8 @@ Below is shown the following phases it is the project divided:
 
 Connections
 
-Code
+"Code":https://github.com/claudiasimongarcia/Arduino-Project/wiki/CODE
 
-Prototype
+"Prototype":https://github.com/claudiasimongarcia/Arduino-Project/wiki/PROTOTYPE
 
-Video
+"Video":https://github.com/claudiasimongarcia/Arduino-Project/wiki/VIDEO

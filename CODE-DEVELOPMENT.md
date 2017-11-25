@@ -11,8 +11,8 @@ It essentially combines a simple optical heart rate sensor with amplification an
 
 Pulse sensor pin - Arduino pin
 # 
-       -             Gnd pint
-       +             5v pint
+       -             Gnd pin
+       +             3.5v pin
        s             Arduino A0 (analog input 0)
 
 Below you can read the code we have used to try the Pulse Sensor: 
@@ -34,6 +34,13 @@ void loop() {
 # 
 **TOUCH SENSOR STRIP:**
 
+>Connect the sensor’s power supply pins to the arduino board supply pin:
+
+Touch sensor pin - Arduino pin
+# 
+       -            Gnd pin
+       s            Arduino A0 (analog input 0)
+       +            5v pin
 # 
 **DFPLAYER:**
 In order to play mp3 files with Arduino we have incorporated a module with a simplified output directly to the earphones. Also you can add buttons and other devices to control it.
@@ -93,5 +100,4 @@ void loop()
   }
 }
 ```
-
 

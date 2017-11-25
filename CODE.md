@@ -1,4 +1,4 @@
-First of all, we have been developing a code, that finally has change several things. This first one is though in the first idea, for the glove.
+First of all, we have been developing a code, that finally has change several things. This first one is though in the _first idea, for the glove_.
 
 ```java
 #include <TMRpcm.h>
@@ -127,5 +127,226 @@ void volFunction(){
 ```
 
 
+After thinking about other types of interactions, we have developed a new code modifying details of the previous one. The final result has been the design of an mp3 and, the most important detail, all its functions are through a button.
+This is the **final code** for our project: 
 
-This is our final code to of our project: 
+```java
+#include "Arduino.h"
+#include "SoftwareSerial.h"
+#include "DFRobotDFPlayerMini.h"
+
+SoftwareSerial mySoftwareSerial(10, 11); // RX, TX
+DFRobotDFPlayerMini myDFPlayer;
+
+int b = 4;//botton ON OFF
+
+//count botton
+int count = 0;
+
+//millis
+unsigned long before_on;
+unsigned long before_functions;
+unsigned long time_functions;
+
+//comprobation change song variable
+boolean change_song = false;
+
+//button first time pressed
+int b_pressed = 0;
+
+
+//pulse declaration analog in
+int pulse_pin = 0;
+int p;
+
+//state variable
+boolean state = false;
+
+//volume pin
+int volume_pin = 1;
+//volume variable
+int v[20];
+int volume_change = 0;
+int v_final;
+
+//music declaration
+int song;
+
+//state DFPlayer
+int busyDFPlayer = 8;
+boolean busy;
+
+void setup()
+{
+  mySoftwareSerial.begin(9600);
+  Serial.begin(115200);
+
+  if (!myDFPlayer.begin(mySoftwareSerial)) {  //Use softwareSerial to communicate with mp3.
+    Serial.println(F("placa conectada"));
+    while (true);
+  }
+
+  //botton pins declarations
+  pinMode(b, INPUT_PULLUP);
+
+  //pulse pin
+  pinMode(pulse_pin, INPUT);
+
+  //volume pin
+  pinMode(volume_pin, INPUT);
+
+  //DFPlayer display state busy
+  pinMode(busyDFPlayer, INPUT);
+
+  myDFPlayer.volume(v[5]);  //Set volume value. From 0 to 30
+}
+
+void loop() {
+  if (!state) { //state of arduino is off
+    off();//enter to the function off
+  }
+  else if (state) { //state of arduino is on
+    on();//enter to the function on
+  }
+}
+
+void off() {
+  button_press();
+  myDFPlayer.pause();
+  delay(200);
+}
+
+void on() {
+  busy = digitalRead(busyDFPlayer);
+  button_press();
+  vol();
+  if (busy == true) {//if its true the Display is off
+    p = detect_pulse();
+    song = select_song();
+    myDFPlayer.play(song);
+    delay(200);
+  }
+  else {
+    functions();
+  }
+}
+
+int detect_pulse() {
+  p = analogRead(pulse_pin);
+  delay(200);
+  return p;
+}
+
+int select_song() {
+  if (p < 50) {
+    song = int(random(1, 10));
+  }
+  else if (50 <= p && p < 70) {
+    song = int(random(11, 20));
+  }
+  else if (p >= 70) {
+    song = int(random(21, 30));
+  }
+  Serial.println("Pulsation :");
+  Serial.println(p);
+  Serial.println("Song number :");
+  Serial.println(song);
+  delay(200);
+  Serial.println("Volumen");
+  Serial.println(v[5]);
+  return song;
+}
+
+void functions() {
+  button_press();
+  if (change_song) {
+    p = detect_pulse();
+    song = select_song();
+    myDFPlayer.play(song);
+    change_song = false;
+    delay(200);
+  }
+}
+
+void button_press() {
+  if (!digitalRead(b)) {
+    if (b_pressed == 0) {
+      before_on = millis();
+      before_functions = millis();
+      b_pressed = 1;
+      Serial.println("pressed");
+      Serial.println(b_pressed);
+      delay(50);
+    }
+
+    while (!digitalRead(b)) {
+      if (millis() - before_on > 1000) {
+        if (state) state = false;
+        else state = true;
+        b_pressed = 0;
+      }
+    }
+
+  }
+  while (0 < (millis() - before_functions) && (millis() - before_functions) < 1000 && state) {
+    Serial.println("estas dentro");
+    if (count != 2) count = 1;
+    if (!digitalRead(b)) {
+      count = 2;
+      Serial.println("count");
+      Serial.println(count);
+      while (!digitalRead);
+      delay(50);
+    }
+    while (!digitalRead);
+    delay(100);
+  }
+
+  if ( count == 1) {
+    myDFPlayer.next();
+    change_song = true;
+    Serial.println("next");
+    Serial.println(count);
+    delay(300);
+  }
+
+
+  else if (count == 2) {
+    myDFPlayer.previous();
+    change_song = true;
+    Serial.println("prev");
+    Serial.println(count);
+    delay(300);
+  }
+  else {
+    count = 0;
+    b_pressed = 0;
+  }
+  if (change_song == true) {
+    count = 0;
+    b_pressed = 0;
+  }
+
+}
+
+void vol() {
+  for (int i = 0; i < 20; i++) {
+    v[i] = analogRead(volume_pin);
+    if (v[i]==v[i-1]) {
+      volume_change++;
+      delay(200);
+    }
+  }
+
+  if (volume_change>=19) {
+    v_final = map(v[5], 0, 1023, 0, 30);
+    myDFPlayer.volume(v_final);
+    Serial.println("volumen final");
+    Serial.println(v_final);
+    volume_change = 0;
+    delay(200);
+  }
+
+}
+
+```

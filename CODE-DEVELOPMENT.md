@@ -3,6 +3,7 @@ To start experimenting with the different components, we have been testing some 
 **PULSE SENSOR:**
 It essentially combines a simple optical heart rate sensor with amplification and noise cancellation circuitry making it fast and easy to get reliable pulse readings. This is how it works, reads the light process it. With this parameters, determines the pulse.
 
+![how it works](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/sensor-principle.jpg)
 
 Connect the sensor’s power supply pins to the arduino board supply pin:
 

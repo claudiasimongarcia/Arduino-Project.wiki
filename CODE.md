@@ -131,6 +131,8 @@ After thinking about other types of interactions, we have developed a new code m
 This is the **final code** for our project: 
 
 ```java
+// 3 bookstores to make the Dfplayer able to work
+
 #include "Arduino.h"
 #include "SoftwareSerial.h"
 #include "DFRobotDFPlayerMini.h"
@@ -138,31 +140,31 @@ This is the **final code** for our project:
 SoftwareSerial mySoftwareSerial(10, 11); // RX, TX
 DFRobotDFPlayerMini myDFPlayer;
 
+// declar the button pin
 int b = 4;//botton ON OFF
 
-//count botton
+//count button for how many times it has been press
 int count = 0;
 
-//millis
+//millis, counting the seconds at the time the button has been press
 unsigned long before_on;
 unsigned long before_functions;
 unsigned long time_functions;
 
-//comprobation change song variable
+//checking change song variable
 boolean change_song = false;
 
 //button first time pressed
 int b_pressed = 0;
 
-
 //pulse declaration analog in
 int pulse_pin = 0;
 int p;
 
-//state variable
+//state variable (turn on or off)
 boolean state = false;
 
-//volume pin
+//declare volume pin
 int volume_pin = 1;
 //volume variable
 int v[20];
@@ -186,7 +188,7 @@ void setup()
     while (true);
   }
 
-  //botton pins declarations
+  //button pins declarations
   pinMode(b, INPUT_PULLUP);
 
   //pulse pin
@@ -198,7 +200,8 @@ void setup()
   //DFPlayer display state busy
   pinMode(busyDFPlayer, INPUT);
 
-  myDFPlayer.volume(v[5]);  //Set volume value. From 0 to 30
+  //Set volume value. From 0 to 30
+  myDFPlayer.volume(v[5]);  
 }
 
 void loop() {
@@ -210,20 +213,22 @@ void loop() {
   }
 }
 
+// function to turn off the mp3
 void off() {
-  button_press();
-  myDFPlayer.pause();
+  button_press(); // fuction button
+  myDFPlayer.pause(); 
   delay(200);
 }
 
+// function to turn on the mp3
 void on() {
-  busy = digitalRead(busyDFPlayer);
-  button_press();
-  vol();
-  if (busy == true) {//if its true the Display is off
-    p = detect_pulse();
-    song = select_song();
-    myDFPlayer.play(song);
+  busy = digitalRead(busyDFPlayer); // read if the busy is on
+  button_press(); // function button
+  vol(); // function volume
+  if (busy == true) {     //if its true, the Display is off
+    p = detect_pulse();   // number of the user pulse
+    song = select_song();  // number of the song selected
+    myDFPlayer.play(song);  // play the song
     delay(200);
   }
   else {
@@ -231,21 +236,23 @@ void on() {
   }
 }
 
+// 
 int detect_pulse() {
-  p = analogRead(pulse_pin);
+  p = analogRead(pulse_pin);  // read the user pulse
   delay(200);
   return p;
 }
 
+// function to select the song, depending on the pulse
 int select_song() {
-  if (p < 50) {
+  if (p < 50) {         // if is under 50, play relax songs
     song = int(random(1, 10));
   }
-  else if (50 <= p && p < 70) {
+  else if (50 <= p && p < 70) {   // if is between 50 and 70, play regular songs
     song = int(random(11, 20));
   }
   else if (p >= 70) {
-    song = int(random(21, 30));
+    song = int(random(21, 30));    // if is up 70, play hit songs
   }
   Serial.println("Pulsation :");
   Serial.println(p);
@@ -257,37 +264,42 @@ int select_song() {
   return song;
 }
 
+// function to change song
 void functions() {
   button_press();
-  if (change_song) {
+  if (change_song) { // if the button is press, change the song, read the pulse number, select the song and play
     p = detect_pulse();
     song = select_song();
     myDFPlayer.play(song);
-    change_song = false;
+    change_song = false;  // change the song state to false
     delay(200);
   }
 }
 
+
+// function to read if the button is press
 void button_press() {
   if (!digitalRead(b)) {
     if (b_pressed == 0) {
-      before_on = millis();
-      before_functions = millis();
-      b_pressed = 1;
+      before_on = millis(); // start counting the seconds that is been press for the first time
+      before_functions = millis(); // start counting the seconds for the functions
+      b_pressed = 1; // detect it has been press 1 time
       Serial.println("pressed");
       Serial.println(b_pressed);
       delay(50);
     }
 
     while (!digitalRead(b)) {
-      if (millis() - before_on > 1000) {
+      if (millis() - before_on > 1000) {  // if the button is press more than 2 seconds, the mp3 will turn on, and the same to turn off
         if (state) state = false;
         else state = true;
-        b_pressed = 0;
+        b_pressed = 0;  
       }
     }
 
   }
+
+  // detect how many times it has been pressed for 1 second
   while (0 < (millis() - before_functions) && (millis() - before_functions) < 1000 && state) {
     Serial.println("estas dentro");
     if (count != 2) count = 1;
@@ -302,6 +314,7 @@ void button_press() {
     delay(100);
   }
 
+  // if is press one time, change to the next song
   if ( count == 1) {
     myDFPlayer.next();
     change_song = true;
@@ -310,7 +323,7 @@ void button_press() {
     delay(300);
   }
 
-
+  // if is press two times, change to the previous song
   else if (count == 2) {
     myDFPlayer.previous();
     change_song = true;
@@ -318,10 +331,14 @@ void button_press() {
     Serial.println(count);
     delay(300);
   }
+
+  // if it hasen't been press during the time, nothing
   else {
     count = 0;
     b_pressed = 0;
   }
+
+  // if the song has change, start again the count
   if (change_song == true) {
     count = 0;
     b_pressed = 0;
@@ -329,21 +346,23 @@ void button_press() {
 
 }
 
+// function for the volume
 void vol() {
-  for (int i = 0; i < 20; i++) {
+  for (int i = 0; i < 20; i++) {  // read under 20 values
     v[i] = analogRead(volume_pin);
-    if (v[i]==v[i-1]) {
+    if (v[i]==v[i-1]) { // if the value of the now and the value of before are equal, add 1 for the volume change
       volume_change++;
       delay(200);
     }
   }
 
+  // if the 20 values are the same, change the volume and keep it
   if (volume_change>=19) {
-    v_final = map(v[5], 0, 1023, 0, 30);
+    v_final = map(v[5], 0, 1023, 0, 30); //ajust values
     myDFPlayer.volume(v_final);
     Serial.println("volumen final");
     Serial.println(v_final);
-    volume_change = 0;
+    volume_change = 0; // after changing, start again the count
     delay(200);
   }
 

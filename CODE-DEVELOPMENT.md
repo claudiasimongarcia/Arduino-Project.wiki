@@ -1,14 +1,16 @@
 To start experimenting with the different components, we have been testing some of them separately:
 
 **PULSE SENSOR:**
-It essentially combines a simple optical heart rate sensor with amplification and noise cancellation circuitry making it fast and easy to get reliable pulse readings.
+It essentially combines a simple optical heart rate sensor with amplification and noise cancellation circuitry making it fast and easy to get reliable pulse readings. This is how it works, reads the light process it. With this parameters, determines the pulse.
+
 
 Connect the sensor’s power supply pins to the arduino board supply pin:
 
-Pulse sensor pin	Arduino pin
- –	                Gnd pin
- +	                5v pin
- s	                Arduino A0 (analog input 0)
+Pulse sensor pin - Arduino pin
+#
+       -             Gnd pint
+       +             5v pint
+       s             Arduino A0 (analog input 0)
 
 Below you can read the code we have used to try the Pulse Sensor: 
 
@@ -39,7 +41,6 @@ This is an image of all the pins that the module has. In our case we just have u
 - To save the mp3 files in the SD card, you have to create a mp3 folder and save the files there with this codification: "0001.mp3".
 
 Below you can read the code we have used to try the DfPlayer: 
-
 
 
 

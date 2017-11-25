@@ -1,5 +1,15 @@
 Here's a list of all the material we have used to develop the prototype.
 
+- 1 arduino nano
+- 1 pulse sensor
+- 1 button
+- 1 SD
+- 1 DfPlayer
+- 1 jack
+- 1 touch sensor strip
+- 2 batteries
+
+
 **Arduino materials:**
 
 _**Arduino Nano**_: As the strip it is not to big, we have to consider an arduino nano to involve all the components.
@@ -21,7 +31,7 @@ _**SD target**_: To save the lists and the songs.
 
 ![SD](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/14226692_Alt02.jpeg)
 
-_**Card reader module**_: Read the songs and play them.
+_**DfPlayer**_: Read the songs and play them.
 
 ![card](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/u-disk-audio-player-sd-card-voice-module-mp3-sound-module-wtv020-sd-16p-arduino-1.jpg)
 
@@ -38,6 +48,7 @@ _**Resistences**_
 ![resistencies](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/Resistencias.png)
 
 _**Batteries**_ and battery case
+
 
 **Prototype materials:**
 

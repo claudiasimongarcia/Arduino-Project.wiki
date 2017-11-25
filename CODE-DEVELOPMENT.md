@@ -34,6 +34,8 @@ void loop() {
 # 
 **TOUCH SENSOR STRIP:**
 
+Detect where someone touches along a stip. As your finger moves up and down the strip, the resistance changes, just like a regular potentiometer.
+
 >Connect the sensor’s power supply pins to the arduino board supply pin:
 
 Touch sensor pin - Arduino pin
@@ -41,6 +43,27 @@ Touch sensor pin - Arduino pin
        -            Gnd pin
        s            Arduino A0 (analog input 0)
        +            5v pin
+
+Below you can read the code we have used to try the Pulse Sensor: 
+
+```java
+int potPin = 2;    // select the input pin for the potentiometer
+int ledPin = 13;   // select the pin for the LED
+int val = 0;       // variable to store the value coming from the sensor
+
+void setup() {
+  pinMode(ledPin, OUTPUT);  // declare the ledPin as an OUTPUT
+}
+
+void loop() {
+  val = analogRead(potPin);    // read the value from the sensor
+  digitalWrite(ledPin, HIGH);  // turn the ledPin on
+  delay(val);                  // stop the program for some time
+  digitalWrite(ledPin, LOW);   // turn the ledPin off
+  delay(val);                  // stop the program for some time
+}
+```
+
 # 
 **DFPLAYER:**
 In order to play mp3 files with Arduino we have incorporated a module with a simplified output directly to the earphones. Also you can add buttons and other devices to control it.
@@ -100,4 +123,3 @@ void loop()
   }
 }
 ```
-

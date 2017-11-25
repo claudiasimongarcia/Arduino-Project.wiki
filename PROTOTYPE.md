@@ -3,7 +3,7 @@ The first step we have done to do the **PROTOTYPE** is the circuit built on the 
 (FOTO)
 
 
-The second step has been the welded circuit. The connections are between the DfPlayer, the jack, the pulse and the Arduino nano. The photos shows how we have done and the final result. In this case, we have tried to do the smallest as possible to fit in the product.
+The second step has been to weld the circuit. The connections are between the the Arduino nano, the DfPlayer, the jack, the pulse sensor and the touch sensor strip.The photo shows how we have done and the final result. In this case, we have tried to do the smallest as possible to fit in the product.
 
 (FOTOS)
 

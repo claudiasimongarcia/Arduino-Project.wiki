@@ -10,4 +10,4 @@ The third step has been the prototype. We have sew a first example to fit all th
 
 ![Prototype3](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/IMG_5230.jpg)
 
-(FOTO AMB USUARI)
+![User](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/Captura%20de%20pantalla%202017-12-09%20a%20les%2011.06.02.png)

@@ -8,6 +8,6 @@ The second step has been to weld the circuit. The connections are between the th
 
 The third step has been the prototype. We have sew a first example to fit all the components inside and to adapt the strip at the body.
 
-![Prototype3](https://github.com/claudiasimongarcia/Arduino-Project/commit/e39d46833c3e3dcb717e279e8561f7cb80ad5c9b)
+![Prototype3](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/IMG_5230.jpg)
 
 (FOTO AMB USUARI)

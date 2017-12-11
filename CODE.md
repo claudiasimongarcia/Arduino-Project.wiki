@@ -131,8 +131,10 @@ After thinking about other types of interactions, we have developed a new code m
 This is the **final code** for our project: 
 
 ```java
-// 3 bookstores to make the Dfplayer able to work
 
+//reference: By [Angelo qiao]
+
+// 3 libraries to make the Dfplayer able to work
 #include "Arduino.h"
 #include "SoftwareSerial.h"
 #include "DFRobotDFPlayerMini.h"

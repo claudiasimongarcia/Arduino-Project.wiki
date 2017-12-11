@@ -1,13 +1,16 @@
 Here's a list of all the material we have used to develop the prototype.
 
 - 1 arduino nano (1€)
-- 1 pulse sensor
-- 1 button
-- 1 SD
-- 1 DfPlayer
-- 1 jack
-- 1 touch sensor strip
-- 2 batteries
+- 1 pulse sensor (2,5€)
+- 1 button (0,075€)
+- 1 SD (15€)
+- 1 DfPlayer (3,95€)
+- 1 jack (1,5€)
+- 1 touch sensor strip (6,5€)
+- 2 batteries (3,7€)
+- 2 resistences (0,02€)
+
+TOTAL = 34,245€
 
 
 **Arduino materials:**

@@ -29,3 +29,5 @@ Below is shown the following phases it is the project divided:
 "Prototype":https://github.com/claudiasimongarcia/Arduino-Project/wiki/PROTOTYPE
 
 "Video":https://github.com/claudiasimongarcia/Arduino-Project/wiki/VIDEO
+
+"Future improvements":https://github.com/claudiasimongarcia/Arduino-Project/wiki/FUTURE-IMPROVEMENTS

@@ -79,6 +79,7 @@ Below you can read the code we have used to try the DFPlayer:
 
 ```java
  //This example shows the basic function of library for DFPlayer.
+ // reference: By [Angelo qiao]
 
 #include "Arduino.h"
 #include "SoftwareSerial.h"

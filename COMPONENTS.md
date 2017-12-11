@@ -1,6 +1,6 @@
 Here's a list of all the material we have used to develop the prototype.
 
-- 1 arduino nano
+- 1 arduino nano (1€)
 - 1 pulse sensor
 - 1 button
 - 1 SD

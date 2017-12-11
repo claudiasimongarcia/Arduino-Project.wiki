@@ -18,7 +18,7 @@ The idea consists of an elastic strip around the thorax that fits the body and i
 
 The fact of only providing a single button implies defining it as:
 
-- Press 3 seconds to turn on, and also to turn off.
+- Press 2 seconds to turn on, and also to turn off.
 - Press once, is to change the song for the next one.
 - Press twice, is to change the song for the previous one.
 

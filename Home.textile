@@ -22,7 +22,7 @@ Below is shown the following phases it is the project divided:
 
 *IMPLEMENTATION PROCESS*
 
-Diagram
+"Diagram":https://github.com/claudiasimongarcia/Arduino-Project/wiki/DIAGRAM
 
 "Code":https://github.com/claudiasimongarcia/Arduino-Project/wiki/CODE
 

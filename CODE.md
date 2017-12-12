@@ -1,6 +1,7 @@
 First of all, we have been developing a code, that finally has change several things. This first one is though in the _first idea, for the glove_.
 
 ```java
+
 #include <TMRpcm.h>
 #include <SPI.h>
 #include <SD.h>
@@ -131,6 +132,22 @@ After thinking about other types of interactions, we have developed a new code m
 This is the **final code** for our project: 
 
 ```java
+
+/*MUN MP3
+An MP3 that reads the pulse of the user. Depending on the pulse, the mp3 will play different song. If the user, is        running, will detect a high pulse and will play a hitter song. 
+
+  The circuit:
+      Arduino Nano
+      Pulse sensor
+      Touch sensor strip
+      DfPlayer Mini Mp3 + SD
+      Jack
+      1 button
+
+  Created 12 December 2017
+  By Sandro del Val and Claudia Simon
+  This example code is in the public domain.
+*/
 
 //reference: By [Angelo qiao]
 

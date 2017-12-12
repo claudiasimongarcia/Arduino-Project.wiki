@@ -2,3 +2,6 @@ This **diagram** shows the connections through all the components of the circuit
 
 * There are two resistors connected in series (con el ....)
 * Two batteries are connected to the Arduino Nano, to make operated the mp3.
+
+
+![diagram](https://github.com/claudiasimongarcia/Arduino-Project/blob/master/diag-con.png)

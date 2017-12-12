@@ -10,4 +10,6 @@ This project has been useful to apply all the knoledge learned in class into a r
 
 5. Make a connection between the the mp3 and the mobile.
 
+6. Be able to connect the batteries without any problem.
+
 

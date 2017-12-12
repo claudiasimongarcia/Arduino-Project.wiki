@@ -151,7 +151,12 @@ running, will detect a high pulse and will play a hitter song.
   This example code is in the public domain.
 */
 
-//reference: By [Angelo qiao]
+/*
+Reference:
+DFPlayer - A Mini MP3 Player For Arduino
+ <https://www.dfrobot.com/index.php?route=product/product&product_id=1121>
+ By [Angelo qiao](Angelo.qiao@dfrobot.com)
+*/
 
 // 3 libraries to make the Dfplayer able to work
 #include "Arduino.h"

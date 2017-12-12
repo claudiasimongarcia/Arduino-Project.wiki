@@ -134,7 +134,9 @@ This is the **final code** for our project:
 ```java
 
 /*MUN MP3
-An MP3 that reads the pulse of the user. Depending on the pulse, the mp3 will play different song. If the user, is        running, will detect a high pulse and will play a hitter song. 
+An MP3 that reads the pulse of the user. Depending on the pulse,
+the mp3 will play different song. If the user, is        
+running, will detect a high pulse and will play a hitter song. 
 
   The circuit:
       Arduino Nano
